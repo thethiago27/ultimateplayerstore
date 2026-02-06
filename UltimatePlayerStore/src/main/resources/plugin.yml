@@ -1,0 +1,11 @@
+name: UltimatePlayerStore
+version: ${project.version}
+main: net.pentazy.playerstore.Main
+api-version: '1.20'
+description: Player store management plugin
+depend:
+  - Vault
+commands:
+  store:
+    description: Manage your player store
+    usage: /<command> [create|config|uploc|delete|avalite|player]
